@@ -1,0 +1,17 @@
+[package]
+name = "metaimage-rs"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+flate2 = { version = "1.0", default-features = false, features = ["zlib-ng"] }
+ndarray = "0.17"
+image = { version = "0.25", optional = true }
+
+[features]
+default = []
+display = ["image"]
+
+[[example]]
+name = "read_and_display"
+required-features = ["display"]

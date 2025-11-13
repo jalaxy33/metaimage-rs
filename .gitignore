@@ -1,0 +1,24 @@
+# build artifacts
+target
+build
+
+# virtual environment
+.venv/
+
+# dependency version control
+.python-version
+*.lock
+
+# IDE files
+.vscode/
+.idea/
+.zed/
+
+# python cache
+**__pycache__/
+**.py[cod]
+
+
+# generated files
+output/
+
